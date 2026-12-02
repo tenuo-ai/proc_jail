@@ -4,9 +4,9 @@ resolver = "2"
 
 [package]
 name = "proc_jail"
-version = "0.3.1"
+version = "0.4.0"
 edition = "2021"
-rust-version = "1.75"
+rust-version = "1.85"
 license = "MIT OR Apache-2.0"
 description = "Policy-enforced subprocess execution for untrusted input"
 repository = "https://github.com/tenuo-ai/proc_jail"
@@ -16,14 +16,14 @@ keywords = ["security", "process", "sandbox", "injection", "agentic"]
 categories = ["os", "command-line-utilities"]
 
 [dependencies]
-tokio = { version = "1", features = ["process", "time", "io-util", "rt", "macros", "signal"] }
-thiserror = "1"
-tracing = { version = "0.1", optional = true }
-libc = "0.2"
+tokio = { version = "1.54.1", features = ["process", "time", "io-util", "rt", "macros", "signal"] }
+thiserror = "2.0.21"
+tracing = { version = "0.1.44", optional = true }
+libc = "0.2.191"
 
 [dev-dependencies]
-tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
-tempfile = "3"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros"] }
+tempfile = "3.27.0"
 
 [features]
 default = []

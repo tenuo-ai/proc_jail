@@ -19,6 +19,8 @@ A fail-closed process execution guard for untrusted input, automation, and agent
 
 ## Quick Start (Python)
 
+Requires Python 3.9 or newer.
+
 ```bash
 pip install proc_jail
 ```
@@ -49,9 +51,11 @@ print(output.stdout_string())
 
 ## Quick Start (Rust)
 
+Requires Rust 1.85 or newer.
+
 ```toml
 [dependencies]
-proc_jail = "0.2"
+proc_jail = "0.4"
 tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
 ```
 
