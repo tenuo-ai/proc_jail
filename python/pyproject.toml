@@ -1,14 +1,14 @@
 [build-system]
-requires = ["maturin>=1.0,<2.0"]
+requires = ["maturin>=1.16,<2.0"]
 build-backend = "maturin"
 
 [project]
 name = "proc_jail"
-version = "0.3.1"
+version = "0.4.0"
 description = "Policy-enforced subprocess execution for untrusted input"
 readme = "../README.md"
 license = {text = "MIT OR Apache-2.0"}
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
@@ -17,7 +17,6 @@ classifiers = [
     "Operating System :: POSIX :: Linux",
     "Operating System :: MacOS",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
@@ -35,5 +34,5 @@ Repository = "https://github.com/tenuo-ai/proc_jail"
 Documentation = "https://github.com/tenuo-ai/proc_jail#readme"
 
 [tool.maturin]
-features = ["pyo3/extension-module", "pyo3/abi3-py38"]
+features = ["pyo3/extension-module", "pyo3/abi3-py39"]
 module-name = "proc_jail._proc_jail"

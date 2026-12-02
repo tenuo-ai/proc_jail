@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-02
+
+### Changed
+
+- **Breaking:** raised the minimum supported Rust version from 1.75 to 1.85 for Tokio 1.54.1; CI tests the new minimum
+- Updated dependencies to Tokio 1.54.1, thiserror 2.0.21, libc 0.2.191, tracing 0.1.44, tempfile 3.27.0, and PyO3 0.30.1
+- **Breaking:** raised the minimum Python version from 3.8 to 3.9, required by PyO3 0.30; wheels now target the Python 3.9 stable ABI
+- Raised the Maturin build requirement to 1.16
+
 ## [0.3.1] - 2026-10-27
 
 ### Fixed

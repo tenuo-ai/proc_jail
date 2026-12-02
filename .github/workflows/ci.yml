@@ -44,7 +44,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
-        rust: [stable, "1.75"]  # stable + MSRV
+        rust: [stable, "1.85"]  # stable + MSRV
     steps:
       - uses: actions/checkout@v4
       # Stable cargo resolves the lockfile; MSRV-aware fallback keeps
@@ -102,7 +102,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Install maturin
-        run: pip install maturin
+        run: pip install "maturin>=1.16,<2"
       - name: Build Python wheel
         working-directory: python
         run: maturin build
@@ -125,8 +125,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
-        python: ["3.8", "3.15"]
+        os: [ubuntu-24.04, macos-latest]  # Python 3.9 is unavailable on Ubuntu 26.04
+        python: ["3.9", "3.15"]
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
@@ -134,7 +134,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - name: Install dependencies
-        run: pip install "maturin>=1,<2" pytest
+        run: pip install "maturin>=1.16,<2" pytest
       - name: Build and install
         run: |
           cd python && maturin build
